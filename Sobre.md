@@ -2,7 +2,7 @@
 Criar uma aplicação que se comunique com o Spotify e exiba uma lista com as informações dos artistas predefinidos.
 
 ## Tarefas
-2. Cada item da lista deverá exibir uma imagem e o nome do artista.
+1. Cada item da lista deverá exibir uma imagem e o nome do artista.
 3. Estas informações (imagem e nome) deverão ser parte de um link para o perfil do artista.
 4. Incluir testes automatizados.
 5. Criar uma interface com seu estilo para exibir as informações.
