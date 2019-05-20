@@ -1,1 +1,1 @@
-_Disponível na web em [https://haludecassia.github.io/spotify-view/](https://haludecassia.github.io/spotify-view/)_
+_Disponível em [https://haludecassia.github.io/spotify-view/](https://haludecassia.github.io/spotify-view/)_
